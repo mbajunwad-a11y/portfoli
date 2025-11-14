@@ -1,0 +1,16 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient( to bottom left, black, #d8e5ff);
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+}
+#clock{
+    font-size: 60px;
+    padding: 20px;
+    border: 3px solid black;
+    border-radius: 10px;
+    background: grey;
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>debby form</title>
+    <link rel="stylesheet" href="debby.css">
+</head>
+<body>
+  <!--Navigation  -->
+  <header>
+    <nav class="navbar">
+     <div  class="logo">
+        Deborah <span>Portfolio</span>
+     </div>
+     <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+     </ul>
+    </nav>
+  </header>
+  <!-- Home section -->
+   <section id="home" class="home">
+    <div class="home-content">
+        <h1>Hi I'm <span>Deborah Mbajunwa👋</span></h1>
+        <h2>A Passionate Web Developer</h2>
+        <div class="buttons">
+            <a href="#portfolio" class="btn primary">View My Work</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+    </div>
+   </section>
+   <!-- about section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <img src="../Snapchat-1513615743.jpg" alt="Deborah photo" class="profilepic">
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>I'm Deborah, a creative and driven Web Developer. I love combining my design and coding to create meaningful projects that help people and businesses stand out online</p>
+                <div class="skills">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- portfolio section -->
+     <section id="portfolio" class="portfolio">
+        <h2>My Work</h2>
+        <div class="portfolio-grid">
+            <div class="card">
+         <img src="../IMG_20251028_165550_328.jpg" alt="">
+         <h3>Calculator App</h3>
+         <a href="../calculator/" class="btn small">View Project</a>
+            </div>
+            <div class="card">
+          <img src="../1761667214237.IMG_20251028_165515_015.jpg" alt="">
+          <h3>Digital Clock</h3>
+         <a href="../digital clock/" class="btn small">View Project</a>
+            </div>
+            <div class="card">
+          <img src="../1761667187108.IMG_20251028_165704_631.jpg" alt="login acc">
+          <h3>Login and Signup account</h3>
+          <a href="../files (3)/logi acc/idex.html" class="btn small">View Project</a>
+            </div>
+        </div>
+    </section>
+    <!-- contact section -->
+     <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>Let's connect or collaborate- I'd love to hear from you</p>
+      <form action="">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email">
+        <textarea name="" id="box" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+     </section>
+     <footer class="foot">
+        <p>@ 2025 Deborah Mbajunwa. All Right Reserved.</p>
+     </footer>
+     <script>
+        //smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor=>
+            {
+                anchor.addEventListener('click',function(e){
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behaviour: 'smooth'
+                    });
+                });
+            });
+     </script>
+</body>
+</html>

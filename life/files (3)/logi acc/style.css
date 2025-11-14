@@ -1,0 +1,127 @@
+body{
+     font-family: Arial, Helvetica, sans-serif;
+     background: linear-gradient( to bottom left, #8000d7, #d8e5ff);    
+     justify-content: center;
+    }
+    
+#log{
+    background-color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 400px;
+    margin: auto;
+    margin-top: 5rem;
+    margin-bottom: 25px;
+    justify-content: center;
+    /* desigi isie box */
+}
+h1{
+    font-size: 50px;
+    color: #c2b4d4;
+    font-weight: 700;
+    background: linear-gradient(to right, red, blue);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+h2{
+    text-align: center;
+    color: #8000d7;
+    /* logi desig */
+}
+#welcome{
+    text-align: center;
+    margin-bottom: 20px;
+    /* welcome back,desig */
+}
+.i{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    /* email ad password desig */
+}
+
+
+#logibutto{
+    width: 200px;
+    height: 40px ;
+    margin: 10px;
+    margin-left: 6rem;
+    background-color:#c084fc ;
+    border: none;
+    border-radius: 18px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    /* for logi butto */
+}
+#logibutto:hover{
+    background-color: #8000d7;
+}
+
+main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size:14px ;
+    margin: 10px;
+    /* workig o rember me ad forgot password */
+}
+.gree{
+    text-decoration: none;
+    color: green;
+    /* desigig forgot password */
+}.sigup{
+    text-align: center;
+    margin-top: 10px;
+    display: flex;
+    gap: 9rem;
+}
+#google{
+    background: white;
+    margin-bottom: 15px;
+    width: 100%;
+    padding: 10px;
+    border-color: grey;
+    border-radius: 8px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    /* google butto */
+}
+.lie{
+    display: flex;
+}
+.su{
+    color: green;
+    padding-top: 19px;
+    /* workig o sigup word */
+}
+.gap{
+    width: 20px;
+    height: 20px;
+    /* for desigig google logo */
+}
+.logo{
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    margin-top: 42px;
+}
+.header{
+    display: flex;
+    gap: 9px;
+    padding: 5px;
+}
+button a{
+    text-decoration: none;
+    color: black;
+    /* for the a butto decoratio */
+}
+
+

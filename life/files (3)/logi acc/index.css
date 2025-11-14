@@ -1,0 +1,143 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+
+   c
+}
+#head{
+    font-size: 40px;
+    height: 20px;
+    margin-bottom: 4rem;
+    margin-left: 5px;
+    justify-content: center;
+    position: fixed;
+    /* desigig header swiftpay */
+}
+#hoe{
+    color: purple;
+    /* givig color to sigup h1 */
+}
+
+.ame{
+    width: 19rem;
+    height: 2rem;
+    border-radius: 5px;
+    margin: 5px;
+    cursor: pointer;
+    text-align: center;
+    /* workig o my iput */
+    
+}
+.Name{
+    display: grid;
+    width: 19rem;
+    height: 2rem;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 23px;
+    cursor: pointer;
+    /* separatig d iputs */
+}
+
+.ame:hover{
+      border-color: #c084fc;
+}
+#country{
+    padding-left: 1.8rem ;
+    /* putting padding from coutry dowwards */
+}
+select{
+    width: 19rem;
+    height: 2rem;
+    display: grid;
+    width:  19.2rem;
+    height: 2rem;
+    border-radius: 5px;
+    margin: 5px;
+      /* coutry select box */
+
+}
+label{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.sigup{
+    text-align: center;
+    
+}
+#your{
+    margin-top: 10px;
+}
+.log{
+    text-align: center;
+    border-radius: 18px;
+    border: solid grey;
+    color: black;
+    width: 18rem;
+    padding: 3px;
+    margin-left: 5rem;
+    margin-top: 1rem;
+    height: 2rem;
+    cursor: pointer;
+     /* desiig google butto */
+}
+.log:hover{
+    border-color: black;
+}
+button{
+    width: 200px;
+    height: 40px ;
+    margin: 10px;
+    margin-left: 6rem;
+    background-color:#c084fc ;
+    border: none;
+    border-radius: 18px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    /* for create acc butto */
+}
+button:hover{
+     color: black;
+
+}
+
+.cat{
+    background-color: white;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 10px;
+    margin-left: 21rem;
+    width: 30rem;
+    padding-bottom: 1rem;
+    box-shadow: 0.5px 0.5px 0.5px 0.5px ;
+      /* cotaier desig */
+}
+div{
+    padding: 15px;
+}
+button{
+    padding: 10px 10px 10px ;
+    margin-left: 90px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    background-color: plum;
+    border: none;
+    cursor: pointer;
+}
+.checkbox{
+    margin: 7px;
+    /* coutry checkbox */
+}
+strong{
+    color: green;
+}
+p{
+    padding: 2px ;
+    /* text in the google button */
+}
